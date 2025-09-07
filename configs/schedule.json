@@ -1,0 +1,22 @@
+{
+    "276bcca9": {
+        "ru": {
+            "start_time": "12:00",
+            "end_time": "13:00"
+        },
+        "us": {
+            "start_time": "08:00",
+            "end_time": "09:00"
+        }
+    },
+    "W123456": {
+        "ru": {
+            "start_time": "12:00",
+            "end_time": "13:00"
+        },
+        "us": {
+            "start_time": "08:00",
+            "end_time": "09:00"
+        }
+    }
+}

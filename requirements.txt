@@ -1,0 +1,5 @@
+adbutils==2.9.4
+pillow==11.3.0
+pytesseract==0.3.13
+uiautomator2==3.4.0
+numpy==2.3.2
